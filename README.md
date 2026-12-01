@@ -2,7 +2,7 @@
 
 A complete operating system for freelancers, creators, coaches and small agencies: clients, projects, money, content, sales, operations, meetings and reviews. 24 ready-to-import templates in plain Markdown and CSV, so it works in **Notion, Obsidian, Google Sheets, Excel, Airtable** or any text editor — no lock-in.
 
-**Get it (9): https://playmaster72.gumroad.com/l/solopreneur-os-vault**  ·  Landing page: https://quietstack-labs.github.io/solopreneur-os-vault/
+**Get it (9): https://quietstack-labs.github.io/**  ·  Landing page: https://quietstack-labs.github.io/solopreneur-os-vault/
 
 ## What's inside
 
